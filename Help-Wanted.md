@@ -8,3 +8,6 @@
 Related to https://github.com/OSVR/OSVR-Core/pull/404 
 * Verification/advice on **Linux** udev rules
 GitHub issue: https://github.com/OSVR/OSVR-Core/issues/330 
+
+## Packaging help wanted
+* Package OSVR for various Linux distributions (Debian, Ubuntu, Fedora, etc.).
