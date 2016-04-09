@@ -11,3 +11,6 @@ GitHub issue: https://github.com/OSVR/OSVR-Core/issues/330
 
 ## Packaging help wanted
 * Package OSVR for various Linux distributions (Debian, Ubuntu, Fedora, etc.).
+
+## See also
+See also [Help Wanted in Render Manager](https://github.com/sensics/OSVR-RenderManager/wiki)
